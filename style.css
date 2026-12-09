@@ -1,0 +1,247 @@
+header {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: grey solid;
+  border-radius: 10px;
+}
+
+.logo img{
+    width: 75px;
+    height: 75px;
+    position: relative;
+    left: 20px;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+}
+
+nav li{
+    margin-right: 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+
+nav a:hover{
+    color: gray;
+}
+
+body {
+  background: linear-gradient(135deg, #1e1e1e 0%, #a7350c 50%, #eb4306 100%);
+  min-height: 100vh; 
+  width: 85%; 
+  margin-left:auto; 
+  margin-right:auto;
+  background-attachment: fixed;
+}
+
+
+.page-title {
+    text-align: center;
+  }
+  
+.slider-container {
+  position: relative;
+  width: 80%;
+  height: 400px;
+  margin: 0 auto;
+  overflow: hidden;
+  padding: 20px;
+}
+  
+.slider {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+  
+.slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+  
+.prev-button, .next-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;  
+  height: 30px;
+  background-color: transparent;
+  border: none;
+  font-size: 24px;
+  color: white;
+}
+
+.prev-button:hover, .next-button:hover{
+  border: grey solid;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.prev-button {
+  left: 20px;
+}
+  
+.next-button {
+  right: 20px;
+}
+
+.section1 h1{
+    align-self: center;
+}
+
+.text_o_nas{
+  color: #fff;
+  width:80%;
+  font-size:18px;
+  text-align:center; 
+  font-family:Verdana, Geneva, sans-serif;
+  margin-left:auto; 
+  margin-right:auto;  
+}
+
+.galery{
+  color: #fff;
+  width:80%;
+  font-size:18px;
+  text-align:center; 
+  font-family:Verdana, Geneva, sans-serif;
+  margin-left:auto; 
+  margin-right:auto;
+}
+
+.galery img{
+  width: 100%;         
+  max-width: 1000px;    
+  height: auto;         
+  margin-bottom: 40px;
+  border-radius: 10px;
+}
+
+.podval a{
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+.podval a:hover{
+    color: grey;
+}
+
+.podval{
+  display: flex; 
+  justify-content: center;
+  padding: 20px 0;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.obratnuj-zvonok{
+	width: 100%;
+	max-width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+.form-zvonok{
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	padding: 0 20px;
+	box-sizing: border-box;
+  color: #fff;
+}
+.form-zvonok div{
+	padding: 15px 0;
+}
+.bot-send-mail{
+	box-sizing: border-box;
+	width: 100%;
+}
+.form-zvonok label,.form-zvonok input{
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+}
+.form-zvonok label{
+	margin-bottom: 5px;
+	font-weight: bold;
+
+}
+.form-zvonok input{
+	padding: 10px 15px;
+	margin-top: 10px;
+  color: #fff;
+  background-color: #333333;
+  border: 1px #a7401b solid;
+}
+.form-zvonok label span{
+	color: red;
+}
+.form-zvonok .bot-send-mail{
+	padding: 15px;
+	margin-top: 10px;
+	background: none;
+	text-transform: uppercase;
+	color: #333333;
+	font-weight: bold;
+	background-color: #a7401b;
+	cursor: pointer;
+	border: 3px #a7401b solid;
+	border-radius: 5px;
+}
+.form-zvonok .bot-send-mail:hover{
+	color: #a7401b;
+	background-color: #333333;
+}
+
+@media (max-width: 768px) {
+  body {
+    width: 95%;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px 10px;
+  }
+
+  .logo img {
+    left: 0; 
+    margin-bottom: 10px;
+  }
+
+  nav ul {
+    padding: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav li {
+    margin-right: 0;
+  }
+
+  .slider-container {
+    width: 95%;
+    height: 250px;
+    padding: 10px;
+  }
+
+  .text_o_nas, .galery {
+    width: 95%;
+    font-size: 16px;
+  }
+
+  .galery img {
+    margin-bottom: 25px;
+  }
+}
